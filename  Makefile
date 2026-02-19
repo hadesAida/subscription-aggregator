@@ -1,0 +1,7 @@
+.PHONY: swag run
+
+swag:
+	swag init -g cmd/app/main.go
+
+run:
+	docker compose up --build
